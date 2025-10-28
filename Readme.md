@@ -57,12 +57,10 @@ Lista todos os usuários cadastrados no banco de dados.
     ```json
     [
       {
-        "id": 1,
         "email": "usuario1@exemplo.com",
         "nome": "Usuário Um"
       },
       {
-        "id": 2,
         "email": "usuario2@exemplo.com",
         "nome": "Usuário Dois"
       }
@@ -89,7 +87,6 @@ Adiciona um novo usuário ao banco de dados.
 * **Resposta de Sucesso (201 Created):**
     ```json
     {
-      "id": 3,
       "email": "email.novo@exemplo.com",
       "nome": "Nome do Novo Usuário"
     }
@@ -114,7 +111,6 @@ Atualiza o `nome` e/ou `email` de um usuário existente, identificado pelo `id`.
     }
     ```
 * **Resposta de Sucesso (201 Created):**
-    *(Baseado no código original)*
     ```json
     {
       "id": 3,
@@ -145,4 +141,5 @@ Remove um usuário do banco de dados, identificado pelo `id`.
     {
       "error": "Não foi possível deletar o usuário."
     }
+
     ```
